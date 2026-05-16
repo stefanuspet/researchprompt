@@ -11,7 +11,7 @@ export default async function DocNestedPage({
   const doc = await getDocContent(slug);
 
   return (
-    <article className="max-w-3xl px-10 py-8">
+    <article className="max-w-3xl px-4 py-6 md:px-10 md:py-8">
       {doc ? (
         <DocContent html={doc.html} />
       ) : (

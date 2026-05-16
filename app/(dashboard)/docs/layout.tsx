@@ -11,7 +11,7 @@ export default function DocsLayout({
   return (
     <div className="flex min-h-screen">
       <aside
-        className="w-52 shrink-0 border-r overflow-y-auto sticky top-0 h-screen"
+        className="hidden md:block w-52 shrink-0 border-r sticky top-0 h-screen overflow-y-auto"
         style={{
           background: "#0d0d14",
           borderColor: "rgba(255,255,255,0.05)",

@@ -42,7 +42,7 @@ export default async function AdminTrialsPage() {
   const trials = (trialsRaw ?? []) as TrialWithProfile[];
 
   return (
-    <div className="p-8">
+    <div className="p-4 md:p-8">
       <h1
         className="text-2xl font-bold text-white mb-6"
         style={{ fontFamily: "var(--font-display)" }}
@@ -59,7 +59,7 @@ export default async function AdminTrialsPage() {
           return (
             <div
               key={trial.id}
-              className="rounded-xl border p-4 flex items-center gap-4"
+              className="rounded-xl border p-4 flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-4"
               style={{
                 background: "#13131a",
                 borderColor: "rgba(255,255,255,0.05)",
@@ -80,7 +80,7 @@ export default async function AdminTrialsPage() {
                 </p>
               </div>
 
-              <div className="shrink-0 w-32">
+              <div className="sm:shrink-0 sm:w-32">
                 <VoteProgress
                   voteCount={trial.vote_count}
                   totalUsers={totalUsers ?? 0}

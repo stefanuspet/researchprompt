@@ -81,7 +81,7 @@ export default async function TutorialPage() {
   const doc = await getDocContent("ai-rules/system-prompt-klien");
 
   return (
-    <div className="max-w-3xl px-10 py-8">
+    <div className="max-w-3xl px-4 py-6 md:px-10 md:py-8">
       <h1
         className="text-2xl font-bold text-white mb-1"
         style={{ fontFamily: "var(--font-display)" }}

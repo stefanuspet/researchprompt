@@ -24,7 +24,13 @@ const ADMIN_ITEMS = [
   { href: "/admin/trials", label: "Semua Trial", icon: ShieldCheck },
 ];
 
-export function SidebarNav({ profile }: { profile: Profile }) {
+export function SidebarNav({
+  profile,
+  onNavigate,
+}: {
+  profile: Profile;
+  onNavigate?: () => void;
+}) {
   const pathname = usePathname();
   const router = useRouter();
 
@@ -36,6 +42,7 @@ export function SidebarNav({ profile }: { profile: Profile }) {
   async function handleLogout() {
     const supabase = createClient();
     await supabase.auth.signOut();
+    onNavigate?.();
     router.push("/login");
     router.refresh();
   }
@@ -62,6 +69,7 @@ export function SidebarNav({ profile }: { profile: Profile }) {
             <Link
               key={href}
               href={href}
+              onClick={onNavigate}
               className={`flex items-center gap-3 px-3 py-2 rounded-lg text-sm transition-colors ${
                 active
                   ? "bg-violet-500/15 text-violet-300"
@@ -87,6 +95,7 @@ export function SidebarNav({ profile }: { profile: Profile }) {
                 <Link
                   key={href}
                   href={href}
+                  onClick={onNavigate}
                   className={`flex items-center gap-3 px-3 py-2 rounded-lg text-sm transition-colors ${
                     active
                       ? "bg-violet-500/15 text-violet-300"

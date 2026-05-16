@@ -72,7 +72,7 @@ export default function NewTrialPage() {
   }
 
   return (
-    <div className="max-w-2xl px-8 py-8">
+    <div className="max-w-2xl px-4 py-6 md:px-8 md:py-8">
       <h1
         className="text-2xl font-bold text-white mb-6"
         style={{ fontFamily: "var(--font-display)" }}
@@ -92,7 +92,7 @@ export default function NewTrialPage() {
           />
         </Field>
 
-        <div className="grid grid-cols-2 gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <Field label="Style *">
             <Select
               value={style}

@@ -48,7 +48,7 @@ export default async function TrialDetailPage({
   const approved = trial.status === "approved";
 
   return (
-    <div className="max-w-3xl px-8 py-8">
+    <div className="max-w-3xl px-4 py-6 md:px-8 md:py-8">
       <Link
         href="/trials"
         className="flex items-center gap-2 text-sm text-white/40 hover:text-white mb-6 w-fit transition-colors"
